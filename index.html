@@ -320,6 +320,7 @@ td.act{width:1%;white-space:nowrap;text-align:right}
 <div class="topbar">
   <button class="chip" type="button" id="themeBtn">🌙 Tema escuro</button>
   <button class="chip" type="button" id="phonBtn" aria-pressed="false">Fonética</button>
+  <button class="chip" type="button" id="contrBtn" aria-pressed="false">Contrações</button>
 </div>
 
 <div class="tabs" role="tablist">
@@ -579,6 +580,14 @@ const PHON={
 "am":"ÉM","is":"IZ","are":"ÁR","was":"UÂZ","were":"UÂR",
 "has":"HÉZ","had":"HÉD","will":"UIL","not":"NÓT",
 "does":"DÂZ","did":"DID","be":"BI","been":"BIN",
+// contrações
+"I'm":"ÁIM","you're":"IÚR","he's":"HIZ","we're":"UÍR","they're":"THÉR",
+"I've":"ÁIV","you've":"IÚV","we've":"UÍV","they've":"THÊIV",
+"I'd":"ÁID","you'd":"IÚD","he'd":"HID","we'd":"UÍD","they'd":"THÊID",
+"I'll":"ÁIL","you'll":"IÚL","he'll":"HIL","we'll":"UÍL","they'll":"THÊIL",
+"isn't":"Í-zânt","aren't":"ÁRNT","wasn't":"UÂ-zânt","weren't":"UÂRNT",
+"hasn't":"HÉ-zânt","haven't":"HÉ-vânt","hadn't":"HÉ-dânt","won't":"UÔUNT",
+"don't":"DÔUNT","doesn't":"DÂ-zânt","didn't":"DÍ-dânt",
 // bases
 "work":"UÔRK","have":"HÉV","do":"DU","say":"SÊI","go":"GÔU","get":"GUÉT",
 "make":"MÊIK","know":"NÔU","think":"THINK","take":"TÊIK","see":"SI","come":"CÂM",
@@ -750,6 +759,43 @@ function renderPlayer(){
   box.appendChild(st);
 }
 
+/* ========== CONTRAÇÕES ========== */
+// quem + peça da frente
+const CONTR_SUBJ={
+ "I am":"I'm","you are":"you're","he is":"he's","we are":"we're","they are":"they're",
+ "I have":"I've","you have":"you've","he has":"he's","we have":"we've","they have":"they've",
+ "I had":"I'd","you had":"you'd","he had":"he'd","we had":"we'd","they had":"they'd",
+ "I will":"I'll","you will":"you'll","he will":"he'll","we will":"we'll","they will":"they'll"
+};
+// peça da frente + not
+const CONTR_NOT={
+ "is not":"isn't","are not":"aren't","was not":"wasn't","were not":"weren't",
+ "has not":"hasn't","have not":"haven't","had not":"hadn't","will not":"won't",
+ "do not":"don't","does not":"doesn't","did not":"didn't"
+};
+// junta as peças quando a contração está ligada
+function applyContr(slots,md){
+  if(md==="que") return slots;           // pergunta não contrai
+  const s=slots.slice();
+  if(s[2] && s[2].w==="not"){
+    const k=s[1].w+" not";
+    if(CONTR_NOT[k]){
+      s.splice(1,2,{w:CONTR_NOT[k],r:k,k:"aux"});
+      return s;
+    }
+    if(s[1].w==="am"){                    // "amn't" não existe: contrai I + am
+      s.splice(0,2,{w:"I'm",r:"I am",k:"aux"});
+      return s;
+    }
+    return s;
+  }
+  if(s[0] && s[1] && s[0].k==="subj" && s[1].k==="aux"){
+    const k=s[0].w+" "+s[1].w;
+    if(CONTR_SUBJ[k]) s.splice(0,2,{w:CONTR_SUBJ[k],r:k,k:"aux"});
+  }
+  return s;
+}
+
 /* ========== EXPLICAÇÕES ========== */
 const EXPLAIN={
  pres:{f:"QUEM + verbo (+s só no he/she/it)",
@@ -814,7 +860,7 @@ function closeExplain(){ $("ov").hidden=true; }
 const picked=new Set();
 
 /* ========== ESTADO ========== */
-let vi=0, pi=2, ti=0, mode="aff", rate=1, showPhon=false, lastEn="";
+let vi=0, pi=2, ti=0, mode="aff", rate=1, showPhon=false, contr=false, lastEn="";
 
 /* ========== VOZ ========== */
 const HAS_TTS = typeof window!=="undefined" && "speechSynthesis" in window;
@@ -839,7 +885,7 @@ document.addEventListener("click",e=>{
 
 /* ========== MONTAGEM ========== */
 // devolve {slots:[{w,r,k}], rules:["texto",...], pt:"...", note:"..."}
-function build(v,p,tid,md){
+function build(v,p,tid,md,useContr){
   const P=PEOPLE[p], base=v.en[0], s3=v.en[1], ing=v.en[2], pst=v.en[3], done=v.en[4];
   const S={w:P.en,r:"quem",k:"subj"};
   const A=(w,r)=>({w,r,k:"aux"});
@@ -940,6 +986,14 @@ function build(v,p,tid,md){
         pt=(P.pt.charAt(0).toUpperCase()+P.pt.slice(1))+" "+(tid==="past"?v.past[p]:v.pres[p]);
         note="Sem palavra da frente não há o que pular para a frente. O do entra só para ocupar o lugar.";
       }
+    }
+  }
+  const on = (useContr===undefined) ? contr : useContr;
+  if(on){
+    const before=slots.length;
+    slots=applyContr(slots,md);
+    if(slots.length<before){
+      note += (note?" ":"") + "As duas primeiras peças viraram uma só. A regra não mudou — só o jeito de escrever.";
     }
   }
   return {slots,rules,pt,note};
@@ -1177,7 +1231,8 @@ $("tabTrain").onclick=()=>{ showTab("train"); renderScope(); };
 const train={queue:[],goal:12,right:0,wrong:0,cur:null,revealed:false,allVerbs:true};
 
 function norm(s){
-  return (s||"").toLowerCase().replace(/[.,!?;:]/g,"").replace(/\s+/g," ").trim();
+  return (s||"").toLowerCase().replace(/[’´`]/g,"'")
+    .replace(/[.,!?;:]/g,"").replace(/\s+/g," ").trim();
 }
 function pickCard(){
   const v = train.allVerbs ? Math.floor(Math.random()*VERBS.length) : vi;
@@ -1188,8 +1243,13 @@ function pickCard(){
 }
 function cardData(c){
   const v=VERBS[c.v];
-  const b=build(v,c.p,TENSES[c.t].id,"aff");
-  return {v,b,en:sentence(b,"aff"),pt:sentenceLabel(b,"aff")};
+  const b     = build(v,c.p,TENSES[c.t].id,"aff",contr);   // como será mostrado
+  const bPlain= build(v,c.p,TENSES[c.t].id,"aff",false);
+  const bShort= build(v,c.p,TENSES[c.t].id,"aff",true);
+  return {v,b,
+    en:sentence(b,"aff"),
+    alts:[sentence(bPlain,"aff"), sentence(bShort,"aff")],
+    pt:sentenceLabel(b,"aff")};
 }
 function renderScope(){
   const box=$("trainScope"); box.innerHTML="";
@@ -1236,7 +1296,7 @@ function wordLine(words,cls){
 function checkAnswer(reveal){
   const d=cardData(train.cur);
   const given=$("trainInput").value;
-  const ok = !reveal && norm(given)===norm(d.en);
+  const ok = !reveal && d.alts.some(a=>norm(a)===norm(given));
   train.revealed=true;
   if(ok) train.right++;
   else{
@@ -1278,9 +1338,14 @@ $("trainInput").addEventListener("keydown",e=>{
   if(e.key==="Enter"){ e.preventDefault(); train.revealed ? nextCard() : checkAnswer(false); }
 });
 
+$("contrBtn").onclick=()=>{
+  contr=!contr;
+  $("contrBtn").setAttribute("aria-pressed",contr);
+  renderAll();
+};
+
 $("search").addEventListener("input",renderVerbs);
 renderAll();
 </script>
 </body>
 </html>
-
