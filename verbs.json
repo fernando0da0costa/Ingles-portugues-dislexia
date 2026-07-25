@@ -1,0 +1,5102 @@
+[
+ {
+  "en": [
+   "add",
+   "adds",
+   "adding",
+   "added",
+   "added"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "adicionar",
+   "adicionando",
+   "adicionado"
+  ],
+  "pres": [
+   "adiciono",
+   "adiciona",
+   "adiciona",
+   "adicionamos",
+   "adicionam"
+  ],
+  "past": [
+   "adicionei",
+   "adicionou",
+   "adicionou",
+   "adicionamos",
+   "adicionaram"
+  ]
+ },
+ {
+  "en": [
+   "agree",
+   "agrees",
+   "agreeing",
+   "agreed",
+   "agreed"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "concordar",
+   "concordando",
+   "concordado"
+  ],
+  "pres": [
+   "concordo",
+   "concorda",
+   "concorda",
+   "concordamos",
+   "concordam"
+  ],
+  "past": [
+   "concordei",
+   "concordou",
+   "concordou",
+   "concordamos",
+   "concordaram"
+  ]
+ },
+ {
+  "en": [
+   "analyze",
+   "analyzes",
+   "analyzing",
+   "analyzed",
+   "analyzed"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "analisar",
+   "analisando",
+   "analisado"
+  ],
+  "pres": [
+   "analiso",
+   "analisa",
+   "analisa",
+   "analisamos",
+   "analisam"
+  ],
+  "past": [
+   "analisei",
+   "analisou",
+   "analisou",
+   "analisamos",
+   "analisaram"
+  ]
+ },
+ {
+  "en": [
+   "apply",
+   "applies",
+   "applying",
+   "applied",
+   "applied"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "aplicar",
+   "aplicando",
+   "aplicado"
+  ],
+  "pres": [
+   "aplico",
+   "aplica",
+   "aplica",
+   "aplicamos",
+   "aplicam"
+  ],
+  "past": [
+   "apliquei",
+   "aplicou",
+   "aplicou",
+   "aplicamos",
+   "aplicaram"
+  ]
+ },
+ {
+  "en": [
+   "argue",
+   "argues",
+   "arguing",
+   "argued",
+   "argued"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "argumentar",
+   "argumentando",
+   "argumentado"
+  ],
+  "pres": [
+   "argumento",
+   "argumenta",
+   "argumenta",
+   "argumentamos",
+   "argumentam"
+  ],
+  "past": [
+   "argumentei",
+   "argumentou",
+   "argumentou",
+   "argumentamos",
+   "argumentaram"
+  ]
+ },
+ {
+  "en": [
+   "ask",
+   "asks",
+   "asking",
+   "asked",
+   "asked"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "perguntar",
+   "perguntando",
+   "perguntado"
+  ],
+  "pres": [
+   "pergunto",
+   "pergunta",
+   "pergunta",
+   "perguntamos",
+   "perguntam"
+  ],
+  "past": [
+   "perguntei",
+   "perguntou",
+   "perguntou",
+   "perguntamos",
+   "perguntaram"
+  ]
+ },
+ {
+  "en": [
+   "assume",
+   "assumes",
+   "assuming",
+   "assumed",
+   "assumed"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "supor",
+   "supondo",
+   "suposto"
+  ],
+  "pres": [
+   "suponho",
+   "supõe",
+   "supõe",
+   "supomos",
+   "supõem"
+  ],
+  "past": [
+   "supus",
+   "supôs",
+   "supôs",
+   "supusemos",
+   "supuseram"
+  ]
+ },
+ {
+  "en": [
+   "become",
+   "becomes",
+   "becoming",
+   "became",
+   "become"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "virar",
+   "virando",
+   "virado"
+  ],
+  "pres": [
+   "viro",
+   "vira",
+   "vira",
+   "viramos",
+   "viram"
+  ],
+  "past": [
+   "virei",
+   "virou",
+   "virou",
+   "viramos",
+   "viraram"
+  ]
+ },
+ {
+  "en": [
+   "begin",
+   "begins",
+   "beginning",
+   "began",
+   "begun"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "iniciar",
+   "iniciando",
+   "iniciado"
+  ],
+  "pres": [
+   "inicio",
+   "inicia",
+   "inicia",
+   "iniciamos",
+   "iniciam"
+  ],
+  "past": [
+   "iniciei",
+   "iniciou",
+   "iniciou",
+   "iniciamos",
+   "iniciaram"
+  ]
+ },
+ {
+  "en": [
+   "break",
+   "breaks",
+   "breaking",
+   "broke",
+   "broken"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "quebrar",
+   "quebrando",
+   "quebrado"
+  ],
+  "pres": [
+   "quebro",
+   "quebra",
+   "quebra",
+   "quebramos",
+   "quebram"
+  ],
+  "past": [
+   "quebrei",
+   "quebrou",
+   "quebrou",
+   "quebramos",
+   "quebraram"
+  ]
+ },
+ {
+  "en": [
+   "bring",
+   "brings",
+   "bringing",
+   "brought",
+   "brought"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "trazer",
+   "trazendo",
+   "trazido"
+  ],
+  "pres": [
+   "trago",
+   "traz",
+   "traz",
+   "trazemos",
+   "trazem"
+  ],
+  "past": [
+   "trouxe",
+   "trouxe",
+   "trouxe",
+   "trouxemos",
+   "trouxeram"
+  ]
+ },
+ {
+  "en": [
+   "build",
+   "builds",
+   "building",
+   "built",
+   "built"
+  ],
+  "irr": 1,
+  "g": "ti",
+  "pt": [
+   "construir",
+   "construindo",
+   "construído"
+  ],
+  "pres": [
+   "construo",
+   "constrói",
+   "constrói",
+   "construímos",
+   "constroem"
+  ],
+  "past": [
+   "construí",
+   "construiu",
+   "construiu",
+   "construímos",
+   "construíram"
+  ]
+ },
+ {
+  "en": [
+   "buy",
+   "buys",
+   "buying",
+   "bought",
+   "bought"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "comprar",
+   "comprando",
+   "comprado"
+  ],
+  "pres": [
+   "compro",
+   "compra",
+   "compra",
+   "compramos",
+   "compram"
+  ],
+  "past": [
+   "comprei",
+   "comprou",
+   "comprou",
+   "compramos",
+   "compraram"
+  ]
+ },
+ {
+  "en": [
+   "call",
+   "calls",
+   "calling",
+   "called",
+   "called"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "chamar",
+   "chamando",
+   "chamado"
+  ],
+  "pres": [
+   "chamo",
+   "chama",
+   "chama",
+   "chamamos",
+   "chamam"
+  ],
+  "past": [
+   "chamei",
+   "chamou",
+   "chamou",
+   "chamamos",
+   "chamaram"
+  ]
+ },
+ {
+  "en": [
+   "carry",
+   "carries",
+   "carrying",
+   "carried",
+   "carried"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "levar",
+   "levando",
+   "levado"
+  ],
+  "pres": [
+   "levo",
+   "leva",
+   "leva",
+   "levamos",
+   "levam"
+  ],
+  "past": [
+   "levei",
+   "levou",
+   "levou",
+   "levamos",
+   "levaram"
+  ]
+ },
+ {
+  "en": [
+   "catch",
+   "catches",
+   "catching",
+   "caught",
+   "caught"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "capturar",
+   "capturando",
+   "capturado"
+  ],
+  "pres": [
+   "capturo",
+   "captura",
+   "captura",
+   "capturamos",
+   "capturam"
+  ],
+  "past": [
+   "capturei",
+   "capturou",
+   "capturou",
+   "capturamos",
+   "capturaram"
+  ]
+ },
+ {
+  "en": [
+   "change",
+   "changes",
+   "changing",
+   "changed",
+   "changed"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "mudar",
+   "mudando",
+   "mudado"
+  ],
+  "pres": [
+   "mudo",
+   "muda",
+   "muda",
+   "mudamos",
+   "mudam"
+  ],
+  "past": [
+   "mudei",
+   "mudou",
+   "mudou",
+   "mudamos",
+   "mudaram"
+  ]
+ },
+ {
+  "en": [
+   "choose",
+   "chooses",
+   "choosing",
+   "chose",
+   "chosen"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "escolher",
+   "escolhendo",
+   "escolhido"
+  ],
+  "pres": [
+   "escolho",
+   "escolhe",
+   "escolhe",
+   "escolhemos",
+   "escolhem"
+  ],
+  "past": [
+   "escolhi",
+   "escolheu",
+   "escolheu",
+   "escolhemos",
+   "escolheram"
+  ]
+ },
+ {
+  "en": [
+   "cite",
+   "cites",
+   "citing",
+   "cited",
+   "cited"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "citar",
+   "citando",
+   "citado"
+  ],
+  "pres": [
+   "cito",
+   "cita",
+   "cita",
+   "citamos",
+   "citam"
+  ],
+  "past": [
+   "citei",
+   "citou",
+   "citou",
+   "citamos",
+   "citaram"
+  ]
+ },
+ {
+  "en": [
+   "click",
+   "clicks",
+   "clicking",
+   "clicked",
+   "clicked"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "clicar",
+   "clicando",
+   "clicado"
+  ],
+  "pres": [
+   "clico",
+   "clica",
+   "clica",
+   "clicamos",
+   "clicam"
+  ],
+  "past": [
+   "cliquei",
+   "clicou",
+   "clicou",
+   "clicamos",
+   "clicaram"
+  ]
+ },
+ {
+  "en": [
+   "come",
+   "comes",
+   "coming",
+   "came",
+   "come"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "vir",
+   "vindo",
+   "vindo"
+  ],
+  "pres": [
+   "venho",
+   "vem",
+   "vem",
+   "vimos",
+   "vêm"
+  ],
+  "past": [
+   "vim",
+   "veio",
+   "veio",
+   "viemos",
+   "vieram"
+  ]
+ },
+ {
+  "en": [
+   "compare",
+   "compares",
+   "comparing",
+   "compared",
+   "compared"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "comparar",
+   "comparando",
+   "comparado"
+  ],
+  "pres": [
+   "comparo",
+   "compara",
+   "compara",
+   "comparamos",
+   "comparam"
+  ],
+  "past": [
+   "comparei",
+   "comparou",
+   "comparou",
+   "comparamos",
+   "compararam"
+  ]
+ },
+ {
+  "en": [
+   "compile",
+   "compiles",
+   "compiling",
+   "compiled",
+   "compiled"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "compilar",
+   "compilando",
+   "compilado"
+  ],
+  "pres": [
+   "compilo",
+   "compila",
+   "compila",
+   "compilamos",
+   "compilam"
+  ],
+  "past": [
+   "compilei",
+   "compilou",
+   "compilou",
+   "compilamos",
+   "compilaram"
+  ]
+ },
+ {
+  "en": [
+   "conclude",
+   "concludes",
+   "concluding",
+   "concluded",
+   "concluded"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "concluir",
+   "concluindo",
+   "concluído"
+  ],
+  "pres": [
+   "concluo",
+   "conclui",
+   "conclui",
+   "concluímos",
+   "concluem"
+  ],
+  "past": [
+   "concluí",
+   "concluiu",
+   "concluiu",
+   "concluímos",
+   "concluíram"
+  ]
+ },
+ {
+  "en": [
+   "configure",
+   "configures",
+   "configuring",
+   "configured",
+   "configured"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "configurar",
+   "configurando",
+   "configurado"
+  ],
+  "pres": [
+   "configuro",
+   "configura",
+   "configura",
+   "configuramos",
+   "configuram"
+  ],
+  "past": [
+   "configurei",
+   "configurou",
+   "configurou",
+   "configuramos",
+   "configuraram"
+  ]
+ },
+ {
+  "en": [
+   "connect",
+   "connects",
+   "connecting",
+   "connected",
+   "connected"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "conectar",
+   "conectando",
+   "conectado"
+  ],
+  "pres": [
+   "conecto",
+   "conecta",
+   "conecta",
+   "conectamos",
+   "conectam"
+  ],
+  "past": [
+   "conectei",
+   "conectou",
+   "conectou",
+   "conectamos",
+   "conectaram"
+  ]
+ },
+ {
+  "en": [
+   "consider",
+   "considers",
+   "considering",
+   "considered",
+   "considered"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "considerar",
+   "considerando",
+   "considerado"
+  ],
+  "pres": [
+   "considero",
+   "considera",
+   "considera",
+   "consideramos",
+   "consideram"
+  ],
+  "past": [
+   "considerei",
+   "considerou",
+   "considerou",
+   "consideramos",
+   "consideraram"
+  ]
+ },
+ {
+  "en": [
+   "continue",
+   "continues",
+   "continuing",
+   "continued",
+   "continued"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "continuar",
+   "continuando",
+   "continuado"
+  ],
+  "pres": [
+   "continuo",
+   "continua",
+   "continua",
+   "continuamos",
+   "continuam"
+  ],
+  "past": [
+   "continuei",
+   "continuou",
+   "continuou",
+   "continuamos",
+   "continuaram"
+  ]
+ },
+ {
+  "en": [
+   "copy",
+   "copies",
+   "copying",
+   "copied",
+   "copied"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "copiar",
+   "copiando",
+   "copiado"
+  ],
+  "pres": [
+   "copio",
+   "copia",
+   "copia",
+   "copiamos",
+   "copiam"
+  ],
+  "past": [
+   "copiei",
+   "copiou",
+   "copiou",
+   "copiamos",
+   "copiaram"
+  ]
+ },
+ {
+  "en": [
+   "create",
+   "creates",
+   "creating",
+   "created",
+   "created"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "criar",
+   "criando",
+   "criado"
+  ],
+  "pres": [
+   "crio",
+   "cria",
+   "cria",
+   "criamos",
+   "criam"
+  ],
+  "past": [
+   "criei",
+   "criou",
+   "criou",
+   "criamos",
+   "criaram"
+  ]
+ },
+ {
+  "en": [
+   "cut",
+   "cuts",
+   "cutting",
+   "cut",
+   "cut"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "cortar",
+   "cortando",
+   "cortado"
+  ],
+  "pres": [
+   "corto",
+   "corta",
+   "corta",
+   "cortamos",
+   "cortam"
+  ],
+  "past": [
+   "cortei",
+   "cortou",
+   "cortou",
+   "cortamos",
+   "cortaram"
+  ]
+ },
+ {
+  "en": [
+   "debug",
+   "debugs",
+   "debugging",
+   "debugged",
+   "debugged"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "depurar",
+   "depurando",
+   "depurado"
+  ],
+  "pres": [
+   "depuro",
+   "depura",
+   "depura",
+   "depuramos",
+   "depuram"
+  ],
+  "past": [
+   "depurei",
+   "depurou",
+   "depurou",
+   "depuramos",
+   "depuraram"
+  ]
+ },
+ {
+  "en": [
+   "decide",
+   "decides",
+   "deciding",
+   "decided",
+   "decided"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "decidir",
+   "decidindo",
+   "decidido"
+  ],
+  "pres": [
+   "decido",
+   "decide",
+   "decide",
+   "decidimos",
+   "decidem"
+  ],
+  "past": [
+   "decidi",
+   "decidiu",
+   "decidiu",
+   "decidimos",
+   "decidiram"
+  ]
+ },
+ {
+  "en": [
+   "define",
+   "defines",
+   "defining",
+   "defined",
+   "defined"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "definir",
+   "definindo",
+   "definido"
+  ],
+  "pres": [
+   "defino",
+   "define",
+   "define",
+   "definimos",
+   "definem"
+  ],
+  "past": [
+   "defini",
+   "definiu",
+   "definiu",
+   "definimos",
+   "definiram"
+  ]
+ },
+ {
+  "en": [
+   "delete",
+   "deletes",
+   "deleting",
+   "deleted",
+   "deleted"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "excluir",
+   "excluindo",
+   "excluído"
+  ],
+  "pres": [
+   "excluo",
+   "exclui",
+   "exclui",
+   "excluímos",
+   "excluem"
+  ],
+  "past": [
+   "excluí",
+   "excluiu",
+   "excluiu",
+   "excluímos",
+   "excluíram"
+  ]
+ },
+ {
+  "en": [
+   "demonstrate",
+   "demonstrates",
+   "demonstrating",
+   "demonstrated",
+   "demonstrated"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "demonstrar",
+   "demonstrando",
+   "demonstrado"
+  ],
+  "pres": [
+   "demonstro",
+   "demonstra",
+   "demonstra",
+   "demonstramos",
+   "demonstram"
+  ],
+  "past": [
+   "demonstrei",
+   "demonstrou",
+   "demonstrou",
+   "demonstramos",
+   "demonstraram"
+  ]
+ },
+ {
+  "en": [
+   "deploy",
+   "deploys",
+   "deploying",
+   "deployed",
+   "deployed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "implantar",
+   "implantando",
+   "implantado"
+  ],
+  "pres": [
+   "implanto",
+   "implanta",
+   "implanta",
+   "implantamos",
+   "implantam"
+  ],
+  "past": [
+   "implantei",
+   "implantou",
+   "implantou",
+   "implantamos",
+   "implantaram"
+  ]
+ },
+ {
+  "en": [
+   "describe",
+   "describes",
+   "describing",
+   "described",
+   "described"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "descrever",
+   "descrevendo",
+   "descrito"
+  ],
+  "pres": [
+   "descrevo",
+   "descreve",
+   "descreve",
+   "descrevemos",
+   "descrevem"
+  ],
+  "past": [
+   "descrevi",
+   "descreveu",
+   "descreveu",
+   "descrevemos",
+   "descreveram"
+  ]
+ },
+ {
+  "en": [
+   "design",
+   "designs",
+   "designing",
+   "designed",
+   "designed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "projetar",
+   "projetando",
+   "projetado"
+  ],
+  "pres": [
+   "projeto",
+   "projeta",
+   "projeta",
+   "projetamos",
+   "projetam"
+  ],
+  "past": [
+   "projetei",
+   "projetou",
+   "projetou",
+   "projetamos",
+   "projetaram"
+  ]
+ },
+ {
+  "en": [
+   "develop",
+   "develops",
+   "developing",
+   "developed",
+   "developed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "desenvolver",
+   "desenvolvendo",
+   "desenvolvido"
+  ],
+  "pres": [
+   "desenvolvo",
+   "desenvolve",
+   "desenvolve",
+   "desenvolvemos",
+   "desenvolvem"
+  ],
+  "past": [
+   "desenvolvi",
+   "desenvolveu",
+   "desenvolveu",
+   "desenvolvemos",
+   "desenvolveram"
+  ]
+ },
+ {
+  "en": [
+   "discuss",
+   "discusses",
+   "discussing",
+   "discussed",
+   "discussed"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "discutir",
+   "discutindo",
+   "discutido"
+  ],
+  "pres": [
+   "discuto",
+   "discute",
+   "discute",
+   "discutimos",
+   "discutem"
+  ],
+  "past": [
+   "discuti",
+   "discutiu",
+   "discutiu",
+   "discutimos",
+   "discutiram"
+  ]
+ },
+ {
+  "en": [
+   "do",
+   "does",
+   "doing",
+   "did",
+   "done"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "fazer",
+   "fazendo",
+   "feito"
+  ],
+  "pres": [
+   "faço",
+   "faz",
+   "faz",
+   "fazemos",
+   "fazem"
+  ],
+  "past": [
+   "fiz",
+   "fez",
+   "fez",
+   "fizemos",
+   "fizeram"
+  ]
+ },
+ {
+  "en": [
+   "download",
+   "downloads",
+   "downloading",
+   "downloaded",
+   "downloaded"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "baixar",
+   "baixando",
+   "baixado"
+  ],
+  "pres": [
+   "baixo",
+   "baixa",
+   "baixa",
+   "baixamos",
+   "baixam"
+  ],
+  "past": [
+   "baixei",
+   "baixou",
+   "baixou",
+   "baixamos",
+   "baixaram"
+  ]
+ },
+ {
+  "en": [
+   "draw",
+   "draws",
+   "drawing",
+   "drew",
+   "drawn"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "desenhar",
+   "desenhando",
+   "desenhado"
+  ],
+  "pres": [
+   "desenho",
+   "desenha",
+   "desenha",
+   "desenhamos",
+   "desenham"
+  ],
+  "past": [
+   "desenhei",
+   "desenhou",
+   "desenhou",
+   "desenhamos",
+   "desenharam"
+  ]
+ },
+ {
+  "en": [
+   "drink",
+   "drinks",
+   "drinking",
+   "drank",
+   "drunk"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "beber",
+   "bebendo",
+   "bebido"
+  ],
+  "pres": [
+   "bebo",
+   "bebe",
+   "bebe",
+   "bebemos",
+   "bebem"
+  ],
+  "past": [
+   "bebi",
+   "bebeu",
+   "bebeu",
+   "bebemos",
+   "beberam"
+  ]
+ },
+ {
+  "en": [
+   "drive",
+   "drives",
+   "driving",
+   "drove",
+   "driven"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "dirigir",
+   "dirigindo",
+   "dirigido"
+  ],
+  "pres": [
+   "dirijo",
+   "dirige",
+   "dirige",
+   "dirigimos",
+   "dirigem"
+  ],
+  "past": [
+   "dirigi",
+   "dirigiu",
+   "dirigiu",
+   "dirigimos",
+   "dirigiram"
+  ]
+ },
+ {
+  "en": [
+   "eat",
+   "eats",
+   "eating",
+   "ate",
+   "eaten"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "comer",
+   "comendo",
+   "comido"
+  ],
+  "pres": [
+   "como",
+   "come",
+   "come",
+   "comemos",
+   "comem"
+  ],
+  "past": [
+   "comi",
+   "comeu",
+   "comeu",
+   "comemos",
+   "comeram"
+  ]
+ },
+ {
+  "en": [
+   "establish",
+   "establishes",
+   "establishing",
+   "established",
+   "established"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "estabelecer",
+   "estabelecendo",
+   "estabelecido"
+  ],
+  "pres": [
+   "estabeleço",
+   "estabelece",
+   "estabelece",
+   "estabelecemos",
+   "estabelecem"
+  ],
+  "past": [
+   "estabeleci",
+   "estabeleceu",
+   "estabeleceu",
+   "estabelecemos",
+   "estabeleceram"
+  ]
+ },
+ {
+  "en": [
+   "evaluate",
+   "evaluates",
+   "evaluating",
+   "evaluated",
+   "evaluated"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "avaliar",
+   "avaliando",
+   "avaliado"
+  ],
+  "pres": [
+   "avalio",
+   "avalia",
+   "avalia",
+   "avaliamos",
+   "avaliam"
+  ],
+  "past": [
+   "avaliei",
+   "avaliou",
+   "avaliou",
+   "avaliamos",
+   "avaliaram"
+  ]
+ },
+ {
+  "en": [
+   "examine",
+   "examines",
+   "examining",
+   "examined",
+   "examined"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "examinar",
+   "examinando",
+   "examinado"
+  ],
+  "pres": [
+   "examino",
+   "examina",
+   "examina",
+   "examinamos",
+   "examinam"
+  ],
+  "past": [
+   "examinei",
+   "examinou",
+   "examinou",
+   "examinamos",
+   "examinaram"
+  ]
+ },
+ {
+  "en": [
+   "execute",
+   "executes",
+   "executing",
+   "executed",
+   "executed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "executar",
+   "executando",
+   "executado"
+  ],
+  "pres": [
+   "executo",
+   "executa",
+   "executa",
+   "executamos",
+   "executam"
+  ],
+  "past": [
+   "executei",
+   "executou",
+   "executou",
+   "executamos",
+   "executaram"
+  ]
+ },
+ {
+  "en": [
+   "expect",
+   "expects",
+   "expecting",
+   "expected",
+   "expected"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "esperar",
+   "esperando",
+   "esperado"
+  ],
+  "pres": [
+   "espero",
+   "espera",
+   "espera",
+   "esperamos",
+   "esperam"
+  ],
+  "past": [
+   "esperei",
+   "esperou",
+   "esperou",
+   "esperamos",
+   "esperaram"
+  ]
+ },
+ {
+  "en": [
+   "explain",
+   "explains",
+   "explaining",
+   "explained",
+   "explained"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "explicar",
+   "explicando",
+   "explicado"
+  ],
+  "pres": [
+   "explico",
+   "explica",
+   "explica",
+   "explicamos",
+   "explicam"
+  ],
+  "past": [
+   "expliquei",
+   "explicou",
+   "explicou",
+   "explicamos",
+   "explicaram"
+  ]
+ },
+ {
+  "en": [
+   "fall",
+   "falls",
+   "falling",
+   "fell",
+   "fallen"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "cair",
+   "caindo",
+   "caído"
+  ],
+  "pres": [
+   "caio",
+   "cai",
+   "cai",
+   "caímos",
+   "caem"
+  ],
+  "past": [
+   "caí",
+   "caiu",
+   "caiu",
+   "caímos",
+   "caíram"
+  ]
+ },
+ {
+  "en": [
+   "feel",
+   "feels",
+   "feeling",
+   "felt",
+   "felt"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "sentir",
+   "sentindo",
+   "sentido"
+  ],
+  "pres": [
+   "sinto",
+   "sente",
+   "sente",
+   "sentimos",
+   "sentem"
+  ],
+  "past": [
+   "senti",
+   "sentiu",
+   "sentiu",
+   "sentimos",
+   "sentiram"
+  ]
+ },
+ {
+  "en": [
+   "fetch",
+   "fetches",
+   "fetching",
+   "fetched",
+   "fetched"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "buscar",
+   "buscando",
+   "buscado"
+  ],
+  "pres": [
+   "busco",
+   "busca",
+   "busca",
+   "buscamos",
+   "buscam"
+  ],
+  "past": [
+   "busquei",
+   "buscou",
+   "buscou",
+   "buscamos",
+   "buscaram"
+  ]
+ },
+ {
+  "en": [
+   "find",
+   "finds",
+   "finding",
+   "found",
+   "found"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "encontrar",
+   "encontrando",
+   "encontrado"
+  ],
+  "pres": [
+   "encontro",
+   "encontra",
+   "encontra",
+   "encontramos",
+   "encontram"
+  ],
+  "past": [
+   "encontrei",
+   "encontrou",
+   "encontrou",
+   "encontramos",
+   "encontraram"
+  ]
+ },
+ {
+  "en": [
+   "fix",
+   "fixes",
+   "fixing",
+   "fixed",
+   "fixed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "consertar",
+   "consertando",
+   "consertado"
+  ],
+  "pres": [
+   "conserto",
+   "conserta",
+   "conserta",
+   "consertamos",
+   "consertam"
+  ],
+  "past": [
+   "consertei",
+   "consertou",
+   "consertou",
+   "consertamos",
+   "consertaram"
+  ]
+ },
+ {
+  "en": [
+   "focus",
+   "focuses",
+   "focusing",
+   "focused",
+   "focused"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "focar",
+   "focando",
+   "focado"
+  ],
+  "pres": [
+   "foco",
+   "foca",
+   "foca",
+   "focamos",
+   "focam"
+  ],
+  "past": [
+   "foquei",
+   "focou",
+   "focou",
+   "focamos",
+   "focaram"
+  ]
+ },
+ {
+  "en": [
+   "follow",
+   "follows",
+   "following",
+   "followed",
+   "followed"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "seguir",
+   "seguindo",
+   "seguido"
+  ],
+  "pres": [
+   "sigo",
+   "segue",
+   "segue",
+   "seguimos",
+   "seguem"
+  ],
+  "past": [
+   "segui",
+   "seguiu",
+   "seguiu",
+   "seguimos",
+   "seguiram"
+  ]
+ },
+ {
+  "en": [
+   "forget",
+   "forgets",
+   "forgetting",
+   "forgot",
+   "forgotten"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "esquecer",
+   "esquecendo",
+   "esquecido"
+  ],
+  "pres": [
+   "esqueço",
+   "esquece",
+   "esquece",
+   "esquecemos",
+   "esquecem"
+  ],
+  "past": [
+   "esqueci",
+   "esqueceu",
+   "esqueceu",
+   "esquecemos",
+   "esqueceram"
+  ]
+ },
+ {
+  "en": [
+   "generate",
+   "generates",
+   "generating",
+   "generated",
+   "generated"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "gerar",
+   "gerando",
+   "gerado"
+  ],
+  "pres": [
+   "gero",
+   "gera",
+   "gera",
+   "geramos",
+   "geram"
+  ],
+  "past": [
+   "gerei",
+   "gerou",
+   "gerou",
+   "geramos",
+   "geraram"
+  ]
+ },
+ {
+  "en": [
+   "get",
+   "gets",
+   "getting",
+   "got",
+   "gotten"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "conseguir",
+   "conseguindo",
+   "conseguido"
+  ],
+  "pres": [
+   "consigo",
+   "consegue",
+   "consegue",
+   "conseguimos",
+   "conseguem"
+  ],
+  "past": [
+   "consegui",
+   "conseguiu",
+   "conseguiu",
+   "conseguimos",
+   "conseguiram"
+  ]
+ },
+ {
+  "en": [
+   "give",
+   "gives",
+   "giving",
+   "gave",
+   "given"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "dar",
+   "dando",
+   "dado"
+  ],
+  "pres": [
+   "dou",
+   "dá",
+   "dá",
+   "damos",
+   "dão"
+  ],
+  "past": [
+   "dei",
+   "deu",
+   "deu",
+   "demos",
+   "deram"
+  ]
+ },
+ {
+  "en": [
+   "go",
+   "goes",
+   "going",
+   "went",
+   "gone"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "ir",
+   "indo",
+   "ido"
+  ],
+  "pres": [
+   "vou",
+   "vai",
+   "vai",
+   "vamos",
+   "vão"
+  ],
+  "past": [
+   "fui",
+   "foi",
+   "foi",
+   "fomos",
+   "foram"
+  ]
+ },
+ {
+  "en": [
+   "grow",
+   "grows",
+   "growing",
+   "grew",
+   "grown"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "crescer",
+   "crescendo",
+   "crescido"
+  ],
+  "pres": [
+   "cresço",
+   "cresce",
+   "cresce",
+   "crescemos",
+   "crescem"
+  ],
+  "past": [
+   "cresci",
+   "cresceu",
+   "cresceu",
+   "crescemos",
+   "cresceram"
+  ]
+ },
+ {
+  "en": [
+   "handle",
+   "handles",
+   "handling",
+   "handled",
+   "handled"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "tratar",
+   "tratando",
+   "tratado"
+  ],
+  "pres": [
+   "trato",
+   "trata",
+   "trata",
+   "tratamos",
+   "tratam"
+  ],
+  "past": [
+   "tratei",
+   "tratou",
+   "tratou",
+   "tratamos",
+   "trataram"
+  ]
+ },
+ {
+  "en": [
+   "have",
+   "has",
+   "having",
+   "had",
+   "had"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "ter",
+   "tendo",
+   "tido"
+  ],
+  "pres": [
+   "tenho",
+   "tem",
+   "tem",
+   "temos",
+   "têm"
+  ],
+  "past": [
+   "tive",
+   "teve",
+   "teve",
+   "tivemos",
+   "tiveram"
+  ]
+ },
+ {
+  "en": [
+   "hear",
+   "hears",
+   "hearing",
+   "heard",
+   "heard"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "ouvir",
+   "ouvindo",
+   "ouvido"
+  ],
+  "pres": [
+   "ouço",
+   "ouve",
+   "ouve",
+   "ouvimos",
+   "ouvem"
+  ],
+  "past": [
+   "ouvi",
+   "ouviu",
+   "ouviu",
+   "ouvimos",
+   "ouviram"
+  ]
+ },
+ {
+  "en": [
+   "help",
+   "helps",
+   "helping",
+   "helped",
+   "helped"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "ajudar",
+   "ajudando",
+   "ajudado"
+  ],
+  "pres": [
+   "ajudo",
+   "ajuda",
+   "ajuda",
+   "ajudamos",
+   "ajudam"
+  ],
+  "past": [
+   "ajudei",
+   "ajudou",
+   "ajudou",
+   "ajudamos",
+   "ajudaram"
+  ]
+ },
+ {
+  "en": [
+   "hit",
+   "hits",
+   "hitting",
+   "hit",
+   "hit"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "bater",
+   "batendo",
+   "batido"
+  ],
+  "pres": [
+   "bato",
+   "bate",
+   "bate",
+   "batemos",
+   "batem"
+  ],
+  "past": [
+   "bati",
+   "bateu",
+   "bateu",
+   "batemos",
+   "bateram"
+  ]
+ },
+ {
+  "en": [
+   "identify",
+   "identifies",
+   "identifying",
+   "identified",
+   "identified"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "identificar",
+   "identificando",
+   "identificado"
+  ],
+  "pres": [
+   "identifico",
+   "identifica",
+   "identifica",
+   "identificamos",
+   "identificam"
+  ],
+  "past": [
+   "identifiquei",
+   "identificou",
+   "identificou",
+   "identificamos",
+   "identificaram"
+  ]
+ },
+ {
+  "en": [
+   "import",
+   "imports",
+   "importing",
+   "imported",
+   "imported"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "importar",
+   "importando",
+   "importado"
+  ],
+  "pres": [
+   "importo",
+   "importa",
+   "importa",
+   "importamos",
+   "importam"
+  ],
+  "past": [
+   "importei",
+   "importou",
+   "importou",
+   "importamos",
+   "importaram"
+  ]
+ },
+ {
+  "en": [
+   "include",
+   "includes",
+   "including",
+   "included",
+   "included"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "incluir",
+   "incluindo",
+   "incluído"
+  ],
+  "pres": [
+   "incluo",
+   "inclui",
+   "inclui",
+   "incluímos",
+   "incluem"
+  ],
+  "past": [
+   "incluí",
+   "incluiu",
+   "incluiu",
+   "incluímos",
+   "incluíram"
+  ]
+ },
+ {
+  "en": [
+   "increase",
+   "increases",
+   "increasing",
+   "increased",
+   "increased"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "aumentar",
+   "aumentando",
+   "aumentado"
+  ],
+  "pres": [
+   "aumento",
+   "aumenta",
+   "aumenta",
+   "aumentamos",
+   "aumentam"
+  ],
+  "past": [
+   "aumentei",
+   "aumentou",
+   "aumentou",
+   "aumentamos",
+   "aumentaram"
+  ]
+ },
+ {
+  "en": [
+   "indicate",
+   "indicates",
+   "indicating",
+   "indicated",
+   "indicated"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "indicar",
+   "indicando",
+   "indicado"
+  ],
+  "pres": [
+   "indico",
+   "indica",
+   "indica",
+   "indicamos",
+   "indicam"
+  ],
+  "past": [
+   "indiquei",
+   "indicou",
+   "indicou",
+   "indicamos",
+   "indicaram"
+  ]
+ },
+ {
+  "en": [
+   "install",
+   "installs",
+   "installing",
+   "installed",
+   "installed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "instalar",
+   "instalando",
+   "instalado"
+  ],
+  "pres": [
+   "instalo",
+   "instala",
+   "instala",
+   "instalamos",
+   "instalam"
+  ],
+  "past": [
+   "instalei",
+   "instalou",
+   "instalou",
+   "instalamos",
+   "instalaram"
+  ]
+ },
+ {
+  "en": [
+   "interpret",
+   "interprets",
+   "interpreting",
+   "interpreted",
+   "interpreted"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "interpretar",
+   "interpretando",
+   "interpretado"
+  ],
+  "pres": [
+   "interpreto",
+   "interpreta",
+   "interpreta",
+   "interpretamos",
+   "interpretam"
+  ],
+  "past": [
+   "interpretei",
+   "interpretou",
+   "interpretou",
+   "interpretamos",
+   "interpretaram"
+  ]
+ },
+ {
+  "en": [
+   "investigate",
+   "investigates",
+   "investigating",
+   "investigated",
+   "investigated"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "investigar",
+   "investigando",
+   "investigado"
+  ],
+  "pres": [
+   "investigo",
+   "investiga",
+   "investiga",
+   "investigamos",
+   "investigam"
+  ],
+  "past": [
+   "investiguei",
+   "investigou",
+   "investigou",
+   "investigamos",
+   "investigaram"
+  ]
+ },
+ {
+  "en": [
+   "keep",
+   "keeps",
+   "keeping",
+   "kept",
+   "kept"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "manter",
+   "mantendo",
+   "mantido"
+  ],
+  "pres": [
+   "mantenho",
+   "mantém",
+   "mantém",
+   "mantemos",
+   "mantêm"
+  ],
+  "past": [
+   "mantive",
+   "manteve",
+   "manteve",
+   "mantivemos",
+   "mantiveram"
+  ]
+ },
+ {
+  "en": [
+   "know",
+   "knows",
+   "knowing",
+   "knew",
+   "known"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "saber",
+   "sabendo",
+   "sabido"
+  ],
+  "pres": [
+   "sei",
+   "sabe",
+   "sabe",
+   "sabemos",
+   "sabem"
+  ],
+  "past": [
+   "soube",
+   "soube",
+   "soube",
+   "soubemos",
+   "souberam"
+  ]
+ },
+ {
+  "en": [
+   "lead",
+   "leads",
+   "leading",
+   "led",
+   "led"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "liderar",
+   "liderando",
+   "liderado"
+  ],
+  "pres": [
+   "lidero",
+   "lidera",
+   "lidera",
+   "lideramos",
+   "lideram"
+  ],
+  "past": [
+   "liderei",
+   "liderou",
+   "liderou",
+   "lideramos",
+   "lideraram"
+  ]
+ },
+ {
+  "en": [
+   "learn",
+   "learns",
+   "learning",
+   "learned",
+   "learned"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "aprender",
+   "aprendendo",
+   "aprendido"
+  ],
+  "pres": [
+   "aprendo",
+   "aprende",
+   "aprende",
+   "aprendemos",
+   "aprendem"
+  ],
+  "past": [
+   "aprendi",
+   "aprendeu",
+   "aprendeu",
+   "aprendemos",
+   "aprenderam"
+  ]
+ },
+ {
+  "en": [
+   "leave",
+   "leaves",
+   "leaving",
+   "left",
+   "left"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "sair",
+   "saindo",
+   "saído"
+  ],
+  "pres": [
+   "saio",
+   "sai",
+   "sai",
+   "saímos",
+   "saem"
+  ],
+  "past": [
+   "saí",
+   "saiu",
+   "saiu",
+   "saímos",
+   "saíram"
+  ]
+ },
+ {
+  "en": [
+   "let",
+   "lets",
+   "letting",
+   "let",
+   "let"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "deixar",
+   "deixando",
+   "deixado"
+  ],
+  "pres": [
+   "deixo",
+   "deixa",
+   "deixa",
+   "deixamos",
+   "deixam"
+  ],
+  "past": [
+   "deixei",
+   "deixou",
+   "deixou",
+   "deixamos",
+   "deixaram"
+  ]
+ },
+ {
+  "en": [
+   "like",
+   "likes",
+   "liking",
+   "liked",
+   "liked"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "gostar",
+   "gostando",
+   "gostado"
+  ],
+  "pres": [
+   "gosto",
+   "gosta",
+   "gosta",
+   "gostamos",
+   "gostam"
+  ],
+  "past": [
+   "gostei",
+   "gostou",
+   "gostou",
+   "gostamos",
+   "gostaram"
+  ]
+ },
+ {
+  "en": [
+   "listen",
+   "listens",
+   "listening",
+   "listened",
+   "listened"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "escutar",
+   "escutando",
+   "escutado"
+  ],
+  "pres": [
+   "escuto",
+   "escuta",
+   "escuta",
+   "escutamos",
+   "escutam"
+  ],
+  "past": [
+   "escutei",
+   "escutou",
+   "escutou",
+   "escutamos",
+   "escutaram"
+  ]
+ },
+ {
+  "en": [
+   "live",
+   "lives",
+   "living",
+   "lived",
+   "lived"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "morar",
+   "morando",
+   "morado"
+  ],
+  "pres": [
+   "moro",
+   "mora",
+   "mora",
+   "moramos",
+   "moram"
+  ],
+  "past": [
+   "morei",
+   "morou",
+   "morou",
+   "moramos",
+   "moraram"
+  ]
+ },
+ {
+  "en": [
+   "load",
+   "loads",
+   "loading",
+   "loaded",
+   "loaded"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "carregar",
+   "carregando",
+   "carregado"
+  ],
+  "pres": [
+   "carrego",
+   "carrega",
+   "carrega",
+   "carregamos",
+   "carregam"
+  ],
+  "past": [
+   "carreguei",
+   "carregou",
+   "carregou",
+   "carregamos",
+   "carregaram"
+  ]
+ },
+ {
+  "en": [
+   "look",
+   "looks",
+   "looking",
+   "looked",
+   "looked"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "olhar",
+   "olhando",
+   "olhado"
+  ],
+  "pres": [
+   "olho",
+   "olha",
+   "olha",
+   "olhamos",
+   "olham"
+  ],
+  "past": [
+   "olhei",
+   "olhou",
+   "olhou",
+   "olhamos",
+   "olharam"
+  ]
+ },
+ {
+  "en": [
+   "lose",
+   "loses",
+   "losing",
+   "lost",
+   "lost"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "perder",
+   "perdendo",
+   "perdido"
+  ],
+  "pres": [
+   "perco",
+   "perde",
+   "perde",
+   "perdemos",
+   "perdem"
+  ],
+  "past": [
+   "perdi",
+   "perdeu",
+   "perdeu",
+   "perdemos",
+   "perderam"
+  ]
+ },
+ {
+  "en": [
+   "love",
+   "loves",
+   "loving",
+   "loved",
+   "loved"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "amar",
+   "amando",
+   "amado"
+  ],
+  "pres": [
+   "amo",
+   "ama",
+   "ama",
+   "amamos",
+   "amam"
+  ],
+  "past": [
+   "amei",
+   "amou",
+   "amou",
+   "amamos",
+   "amaram"
+  ]
+ },
+ {
+  "en": [
+   "make",
+   "makes",
+   "making",
+   "made",
+   "made"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "fazer (criar)",
+   "fazendo",
+   "feito"
+  ],
+  "pres": [
+   "faço",
+   "faz",
+   "faz",
+   "fazemos",
+   "fazem"
+  ],
+  "past": [
+   "fiz",
+   "fez",
+   "fez",
+   "fizemos",
+   "fizeram"
+  ]
+ },
+ {
+  "en": [
+   "mean",
+   "means",
+   "meaning",
+   "meant",
+   "meant"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "significar",
+   "significando",
+   "significado"
+  ],
+  "pres": [
+   "significo",
+   "significa",
+   "significa",
+   "significamos",
+   "significam"
+  ],
+  "past": [
+   "signifiquei",
+   "significou",
+   "significou",
+   "significamos",
+   "significaram"
+  ]
+ },
+ {
+  "en": [
+   "measure",
+   "measures",
+   "measuring",
+   "measured",
+   "measured"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "medir",
+   "medindo",
+   "medido"
+  ],
+  "pres": [
+   "meço",
+   "mede",
+   "mede",
+   "medimos",
+   "medem"
+  ],
+  "past": [
+   "medi",
+   "mediu",
+   "mediu",
+   "medimos",
+   "mediram"
+  ]
+ },
+ {
+  "en": [
+   "meet",
+   "meets",
+   "meeting",
+   "met",
+   "met"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "conhecer",
+   "conhecendo",
+   "conhecido"
+  ],
+  "pres": [
+   "conheço",
+   "conhece",
+   "conhece",
+   "conhecemos",
+   "conhecem"
+  ],
+  "past": [
+   "conheci",
+   "conheceu",
+   "conheceu",
+   "conhecemos",
+   "conheceram"
+  ]
+ },
+ {
+  "en": [
+   "merge",
+   "merges",
+   "merging",
+   "merged",
+   "merged"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "mesclar",
+   "mesclando",
+   "mesclado"
+  ],
+  "pres": [
+   "mesclo",
+   "mescla",
+   "mescla",
+   "mesclamos",
+   "mesclam"
+  ],
+  "past": [
+   "mesclei",
+   "mesclou",
+   "mesclou",
+   "mesclamos",
+   "mesclaram"
+  ]
+ },
+ {
+  "en": [
+   "migrate",
+   "migrates",
+   "migrating",
+   "migrated",
+   "migrated"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "migrar",
+   "migrando",
+   "migrado"
+  ],
+  "pres": [
+   "migro",
+   "migra",
+   "migra",
+   "migramos",
+   "migram"
+  ],
+  "past": [
+   "migrei",
+   "migrou",
+   "migrou",
+   "migramos",
+   "migraram"
+  ]
+ },
+ {
+  "en": [
+   "monitor",
+   "monitors",
+   "monitoring",
+   "monitored",
+   "monitored"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "monitorar",
+   "monitorando",
+   "monitorado"
+  ],
+  "pres": [
+   "monitoro",
+   "monitora",
+   "monitora",
+   "monitoramos",
+   "monitoram"
+  ],
+  "past": [
+   "monitorei",
+   "monitorou",
+   "monitorou",
+   "monitoramos",
+   "monitoraram"
+  ]
+ },
+ {
+  "en": [
+   "move",
+   "moves",
+   "moving",
+   "moved",
+   "moved"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "mover",
+   "movendo",
+   "movido"
+  ],
+  "pres": [
+   "movo",
+   "move",
+   "move",
+   "movemos",
+   "movem"
+  ],
+  "past": [
+   "movi",
+   "moveu",
+   "moveu",
+   "movemos",
+   "moveram"
+  ]
+ },
+ {
+  "en": [
+   "need",
+   "needs",
+   "needing",
+   "needed",
+   "needed"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "precisar",
+   "precisando",
+   "precisado"
+  ],
+  "pres": [
+   "preciso",
+   "precisa",
+   "precisa",
+   "precisamos",
+   "precisam"
+  ],
+  "past": [
+   "precisei",
+   "precisou",
+   "precisou",
+   "precisamos",
+   "precisaram"
+  ]
+ },
+ {
+  "en": [
+   "observe",
+   "observes",
+   "observing",
+   "observed",
+   "observed"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "observar",
+   "observando",
+   "observado"
+  ],
+  "pres": [
+   "observo",
+   "observa",
+   "observa",
+   "observamos",
+   "observam"
+  ],
+  "past": [
+   "observei",
+   "observou",
+   "observou",
+   "observamos",
+   "observaram"
+  ]
+ },
+ {
+  "en": [
+   "open",
+   "opens",
+   "opening",
+   "opened",
+   "opened"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "abrir",
+   "abrindo",
+   "aberto"
+  ],
+  "pres": [
+   "abro",
+   "abre",
+   "abre",
+   "abrimos",
+   "abrem"
+  ],
+  "past": [
+   "abri",
+   "abriu",
+   "abriu",
+   "abrimos",
+   "abriram"
+  ]
+ },
+ {
+  "en": [
+   "pass",
+   "passes",
+   "passing",
+   "passed",
+   "passed"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "passar",
+   "passando",
+   "passado"
+  ],
+  "pres": [
+   "passo",
+   "passa",
+   "passa",
+   "passamos",
+   "passam"
+  ],
+  "past": [
+   "passei",
+   "passou",
+   "passou",
+   "passamos",
+   "passaram"
+  ]
+ },
+ {
+  "en": [
+   "pay",
+   "pays",
+   "paying",
+   "paid",
+   "paid"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "pagar",
+   "pagando",
+   "pago"
+  ],
+  "pres": [
+   "pago",
+   "paga",
+   "paga",
+   "pagamos",
+   "pagam"
+  ],
+  "past": [
+   "paguei",
+   "pagou",
+   "pagou",
+   "pagamos",
+   "pagaram"
+  ]
+ },
+ {
+  "en": [
+   "play",
+   "plays",
+   "playing",
+   "played",
+   "played"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "jogar",
+   "jogando",
+   "jogado"
+  ],
+  "pres": [
+   "jogo",
+   "joga",
+   "joga",
+   "jogamos",
+   "jogam"
+  ],
+  "past": [
+   "joguei",
+   "jogou",
+   "jogou",
+   "jogamos",
+   "jogaram"
+  ]
+ },
+ {
+  "en": [
+   "process",
+   "processes",
+   "processing",
+   "processed",
+   "processed"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "processar",
+   "processando",
+   "processado"
+  ],
+  "pres": [
+   "processo",
+   "processa",
+   "processa",
+   "processamos",
+   "processam"
+  ],
+  "past": [
+   "processei",
+   "processou",
+   "processou",
+   "processamos",
+   "processaram"
+  ]
+ },
+ {
+  "en": [
+   "propose",
+   "proposes",
+   "proposing",
+   "proposed",
+   "proposed"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "propor",
+   "propondo",
+   "proposto"
+  ],
+  "pres": [
+   "proponho",
+   "propõe",
+   "propõe",
+   "propomos",
+   "propõem"
+  ],
+  "past": [
+   "propus",
+   "propôs",
+   "propôs",
+   "propusemos",
+   "propuseram"
+  ]
+ },
+ {
+  "en": [
+   "prove",
+   "proves",
+   "proving",
+   "proved",
+   "proven"
+  ],
+  "irr": 1,
+  "g": "acad",
+  "pt": [
+   "provar",
+   "provando",
+   "provado"
+  ],
+  "pres": [
+   "provo",
+   "prova",
+   "prova",
+   "provamos",
+   "provam"
+  ],
+  "past": [
+   "provei",
+   "provou",
+   "provou",
+   "provamos",
+   "provaram"
+  ]
+ },
+ {
+  "en": [
+   "pull",
+   "pulls",
+   "pulling",
+   "pulled",
+   "pulled"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "puxar",
+   "puxando",
+   "puxado"
+  ],
+  "pres": [
+   "puxo",
+   "puxa",
+   "puxa",
+   "puxamos",
+   "puxam"
+  ],
+  "past": [
+   "puxei",
+   "puxou",
+   "puxou",
+   "puxamos",
+   "puxaram"
+  ]
+ },
+ {
+  "en": [
+   "push",
+   "pushes",
+   "pushing",
+   "pushed",
+   "pushed"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "empurrar",
+   "empurrando",
+   "empurrado"
+  ],
+  "pres": [
+   "empurro",
+   "empurra",
+   "empurra",
+   "empurramos",
+   "empurram"
+  ],
+  "past": [
+   "empurrei",
+   "empurrou",
+   "empurrou",
+   "empurramos",
+   "empurraram"
+  ]
+ },
+ {
+  "en": [
+   "put",
+   "puts",
+   "putting",
+   "put",
+   "put"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "colocar",
+   "colocando",
+   "colocado"
+  ],
+  "pres": [
+   "coloco",
+   "coloca",
+   "coloca",
+   "colocamos",
+   "colocam"
+  ],
+  "past": [
+   "coloquei",
+   "colocou",
+   "colocou",
+   "colocamos",
+   "colocaram"
+  ]
+ },
+ {
+  "en": [
+   "reach",
+   "reaches",
+   "reaching",
+   "reached",
+   "reached"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "alcançar",
+   "alcançando",
+   "alcançado"
+  ],
+  "pres": [
+   "alcanço",
+   "alcança",
+   "alcança",
+   "alcançamos",
+   "alcançam"
+  ],
+  "past": [
+   "alcancei",
+   "alcançou",
+   "alcançou",
+   "alcançamos",
+   "alcançaram"
+  ]
+ },
+ {
+  "en": [
+   "read",
+   "reads",
+   "reading",
+   "read",
+   "read"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "ler",
+   "lendo",
+   "lido"
+  ],
+  "pres": [
+   "leio",
+   "lê",
+   "lê",
+   "lemos",
+   "leem"
+  ],
+  "past": [
+   "li",
+   "leu",
+   "leu",
+   "lemos",
+   "leram"
+  ]
+ },
+ {
+  "en": [
+   "receive",
+   "receives",
+   "receiving",
+   "received",
+   "received"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "receber",
+   "recebendo",
+   "recebido"
+  ],
+  "pres": [
+   "recebo",
+   "recebe",
+   "recebe",
+   "recebemos",
+   "recebem"
+  ],
+  "past": [
+   "recebi",
+   "recebeu",
+   "recebeu",
+   "recebemos",
+   "receberam"
+  ]
+ },
+ {
+  "en": [
+   "reduce",
+   "reduces",
+   "reducing",
+   "reduced",
+   "reduced"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "reduzir",
+   "reduzindo",
+   "reduzido"
+  ],
+  "pres": [
+   "reduzo",
+   "reduz",
+   "reduz",
+   "reduzimos",
+   "reduzem"
+  ],
+  "past": [
+   "reduzi",
+   "reduziu",
+   "reduziu",
+   "reduzimos",
+   "reduziram"
+  ]
+ },
+ {
+  "en": [
+   "release",
+   "releases",
+   "releasing",
+   "released",
+   "released"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "liberar",
+   "liberando",
+   "liberado"
+  ],
+  "pres": [
+   "libero",
+   "libera",
+   "libera",
+   "liberamos",
+   "liberam"
+  ],
+  "past": [
+   "liberei",
+   "liberou",
+   "liberou",
+   "liberamos",
+   "liberaram"
+  ]
+ },
+ {
+  "en": [
+   "remember",
+   "remembers",
+   "remembering",
+   "remembered",
+   "remembered"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "lembrar",
+   "lembrando",
+   "lembrado"
+  ],
+  "pres": [
+   "lembro",
+   "lembra",
+   "lembra",
+   "lembramos",
+   "lembram"
+  ],
+  "past": [
+   "lembrei",
+   "lembrou",
+   "lembrou",
+   "lembramos",
+   "lembraram"
+  ]
+ },
+ {
+  "en": [
+   "render",
+   "renders",
+   "rendering",
+   "rendered",
+   "rendered"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "renderizar",
+   "renderizando",
+   "renderizado"
+  ],
+  "pres": [
+   "renderizo",
+   "renderiza",
+   "renderiza",
+   "renderizamos",
+   "renderizam"
+  ],
+  "past": [
+   "renderizei",
+   "renderizou",
+   "renderizou",
+   "renderizamos",
+   "renderizaram"
+  ]
+ },
+ {
+  "en": [
+   "represent",
+   "represents",
+   "representing",
+   "represented",
+   "represented"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "representar",
+   "representando",
+   "representado"
+  ],
+  "pres": [
+   "represento",
+   "representa",
+   "representa",
+   "representamos",
+   "representam"
+  ],
+  "past": [
+   "representei",
+   "representou",
+   "representou",
+   "representamos",
+   "representaram"
+  ]
+ },
+ {
+  "en": [
+   "require",
+   "requires",
+   "requiring",
+   "required",
+   "required"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "exigir",
+   "exigindo",
+   "exigido"
+  ],
+  "pres": [
+   "exijo",
+   "exige",
+   "exige",
+   "exigimos",
+   "exigem"
+  ],
+  "past": [
+   "exigi",
+   "exigiu",
+   "exigiu",
+   "exigimos",
+   "exigiram"
+  ]
+ },
+ {
+  "en": [
+   "restart",
+   "restarts",
+   "restarting",
+   "restarted",
+   "restarted"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "reiniciar",
+   "reiniciando",
+   "reiniciado"
+  ],
+  "pres": [
+   "reinicio",
+   "reinicia",
+   "reinicia",
+   "reiniciamos",
+   "reiniciam"
+  ],
+  "past": [
+   "reiniciei",
+   "reiniciou",
+   "reiniciou",
+   "reiniciamos",
+   "reiniciaram"
+  ]
+ },
+ {
+  "en": [
+   "return",
+   "returns",
+   "returning",
+   "returned",
+   "returned"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "retornar",
+   "retornando",
+   "retornado"
+  ],
+  "pres": [
+   "retorno",
+   "retorna",
+   "retorna",
+   "retornamos",
+   "retornam"
+  ],
+  "past": [
+   "retornei",
+   "retornou",
+   "retornou",
+   "retornamos",
+   "retornaram"
+  ]
+ },
+ {
+  "en": [
+   "review",
+   "reviews",
+   "reviewing",
+   "reviewed",
+   "reviewed"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "revisar",
+   "revisando",
+   "revisado"
+  ],
+  "pres": [
+   "reviso",
+   "revisa",
+   "revisa",
+   "revisamos",
+   "revisam"
+  ],
+  "past": [
+   "revisei",
+   "revisou",
+   "revisou",
+   "revisamos",
+   "revisaram"
+  ]
+ },
+ {
+  "en": [
+   "run",
+   "runs",
+   "running",
+   "ran",
+   "run"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "correr",
+   "correndo",
+   "corrido"
+  ],
+  "pres": [
+   "corro",
+   "corre",
+   "corre",
+   "corremos",
+   "correm"
+  ],
+  "past": [
+   "corri",
+   "correu",
+   "correu",
+   "corremos",
+   "correram"
+  ]
+ },
+ {
+  "en": [
+   "save",
+   "saves",
+   "saving",
+   "saved",
+   "saved"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "salvar",
+   "salvando",
+   "salvado"
+  ],
+  "pres": [
+   "salvo",
+   "salva",
+   "salva",
+   "salvamos",
+   "salvam"
+  ],
+  "past": [
+   "salvei",
+   "salvou",
+   "salvou",
+   "salvamos",
+   "salvaram"
+  ]
+ },
+ {
+  "en": [
+   "say",
+   "says",
+   "saying",
+   "said",
+   "said"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "dizer",
+   "dizendo",
+   "dito"
+  ],
+  "pres": [
+   "digo",
+   "diz",
+   "diz",
+   "dizemos",
+   "dizem"
+  ],
+  "past": [
+   "disse",
+   "disse",
+   "disse",
+   "dissemos",
+   "disseram"
+  ]
+ },
+ {
+  "en": [
+   "see",
+   "sees",
+   "seeing",
+   "saw",
+   "seen"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "ver",
+   "vendo",
+   "visto"
+  ],
+  "pres": [
+   "vejo",
+   "vê",
+   "vê",
+   "vemos",
+   "veem"
+  ],
+  "past": [
+   "vi",
+   "viu",
+   "viu",
+   "vimos",
+   "viram"
+  ]
+ },
+ {
+  "en": [
+   "select",
+   "selects",
+   "selecting",
+   "selected",
+   "selected"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "selecionar",
+   "selecionando",
+   "selecionado"
+  ],
+  "pres": [
+   "seleciono",
+   "seleciona",
+   "seleciona",
+   "selecionamos",
+   "selecionam"
+  ],
+  "past": [
+   "selecionei",
+   "selecionou",
+   "selecionou",
+   "selecionamos",
+   "selecionaram"
+  ]
+ },
+ {
+  "en": [
+   "sell",
+   "sells",
+   "selling",
+   "sold",
+   "sold"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "vender",
+   "vendendo",
+   "vendido"
+  ],
+  "pres": [
+   "vendo",
+   "vende",
+   "vende",
+   "vendemos",
+   "vendem"
+  ],
+  "past": [
+   "vendi",
+   "vendeu",
+   "vendeu",
+   "vendemos",
+   "venderam"
+  ]
+ },
+ {
+  "en": [
+   "send",
+   "sends",
+   "sending",
+   "sent",
+   "sent"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "enviar",
+   "enviando",
+   "enviado"
+  ],
+  "pres": [
+   "envio",
+   "envia",
+   "envia",
+   "enviamos",
+   "enviam"
+  ],
+  "past": [
+   "enviei",
+   "enviou",
+   "enviou",
+   "enviamos",
+   "enviaram"
+  ]
+ },
+ {
+  "en": [
+   "set",
+   "sets",
+   "setting",
+   "set",
+   "set"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "ajustar",
+   "ajustando",
+   "ajustado"
+  ],
+  "pres": [
+   "ajusto",
+   "ajusta",
+   "ajusta",
+   "ajustamos",
+   "ajustam"
+  ],
+  "past": [
+   "ajustei",
+   "ajustou",
+   "ajustou",
+   "ajustamos",
+   "ajustaram"
+  ]
+ },
+ {
+  "en": [
+   "show",
+   "shows",
+   "showing",
+   "showed",
+   "shown"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "mostrar",
+   "mostrando",
+   "mostrado"
+  ],
+  "pres": [
+   "mostro",
+   "mostra",
+   "mostra",
+   "mostramos",
+   "mostram"
+  ],
+  "past": [
+   "mostrei",
+   "mostrou",
+   "mostrou",
+   "mostramos",
+   "mostraram"
+  ]
+ },
+ {
+  "en": [
+   "sit",
+   "sits",
+   "sitting",
+   "sat",
+   "sat"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "sentar",
+   "sentando",
+   "sentado"
+  ],
+  "pres": [
+   "sento",
+   "senta",
+   "senta",
+   "sentamos",
+   "sentam"
+  ],
+  "past": [
+   "sentei",
+   "sentou",
+   "sentou",
+   "sentamos",
+   "sentaram"
+  ]
+ },
+ {
+  "en": [
+   "sleep",
+   "sleeps",
+   "sleeping",
+   "slept",
+   "slept"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "dormir",
+   "dormindo",
+   "dormido"
+  ],
+  "pres": [
+   "durmo",
+   "dorme",
+   "dorme",
+   "dormimos",
+   "dormem"
+  ],
+  "past": [
+   "dormi",
+   "dormiu",
+   "dormiu",
+   "dormimos",
+   "dormiram"
+  ]
+ },
+ {
+  "en": [
+   "solve",
+   "solves",
+   "solving",
+   "solved",
+   "solved"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "resolver",
+   "resolvendo",
+   "resolvido"
+  ],
+  "pres": [
+   "resolvo",
+   "resolve",
+   "resolve",
+   "resolvemos",
+   "resolvem"
+  ],
+  "past": [
+   "resolvi",
+   "resolveu",
+   "resolveu",
+   "resolvemos",
+   "resolveram"
+  ]
+ },
+ {
+  "en": [
+   "speak",
+   "speaks",
+   "speaking",
+   "spoke",
+   "spoken"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "falar",
+   "falando",
+   "falado"
+  ],
+  "pres": [
+   "falo",
+   "fala",
+   "fala",
+   "falamos",
+   "falam"
+  ],
+  "past": [
+   "falei",
+   "falou",
+   "falou",
+   "falamos",
+   "falaram"
+  ]
+ },
+ {
+  "en": [
+   "spend",
+   "spends",
+   "spending",
+   "spent",
+   "spent"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "gastar",
+   "gastando",
+   "gastado"
+  ],
+  "pres": [
+   "gasto",
+   "gasta",
+   "gasta",
+   "gastamos",
+   "gastam"
+  ],
+  "past": [
+   "gastei",
+   "gastou",
+   "gastou",
+   "gastamos",
+   "gastaram"
+  ]
+ },
+ {
+  "en": [
+   "stand",
+   "stands",
+   "standing",
+   "stood",
+   "stood"
+  ],
+  "irr": 1,
+  "g": "mov",
+  "pt": [
+   "ficar de pé",
+   "ficando de pé",
+   "ficado de pé"
+  ],
+  "pres": [
+   "fico de pé",
+   "fica de pé",
+   "fica de pé",
+   "ficamos de pé",
+   "ficam de pé"
+  ],
+  "past": [
+   "fiquei de pé",
+   "ficou de pé",
+   "ficou de pé",
+   "ficamos de pé",
+   "ficaram de pé"
+  ]
+ },
+ {
+  "en": [
+   "start",
+   "starts",
+   "starting",
+   "started",
+   "started"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "começar",
+   "começando",
+   "começado"
+  ],
+  "pres": [
+   "começo",
+   "começa",
+   "começa",
+   "começamos",
+   "começam"
+  ],
+  "past": [
+   "comecei",
+   "começou",
+   "começou",
+   "começamos",
+   "começaram"
+  ]
+ },
+ {
+  "en": [
+   "state",
+   "states",
+   "stating",
+   "stated",
+   "stated"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "afirmar",
+   "afirmando",
+   "afirmado"
+  ],
+  "pres": [
+   "afirmo",
+   "afirma",
+   "afirma",
+   "afirmamos",
+   "afirmam"
+  ],
+  "past": [
+   "afirmei",
+   "afirmou",
+   "afirmou",
+   "afirmamos",
+   "afirmaram"
+  ]
+ },
+ {
+  "en": [
+   "stay",
+   "stays",
+   "staying",
+   "stayed",
+   "stayed"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "ficar",
+   "ficando",
+   "ficado"
+  ],
+  "pres": [
+   "fico",
+   "fica",
+   "fica",
+   "ficamos",
+   "ficam"
+  ],
+  "past": [
+   "fiquei",
+   "ficou",
+   "ficou",
+   "ficamos",
+   "ficaram"
+  ]
+ },
+ {
+  "en": [
+   "stop",
+   "stops",
+   "stopping",
+   "stopped",
+   "stopped"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "parar",
+   "parando",
+   "parado"
+  ],
+  "pres": [
+   "paro",
+   "para",
+   "para",
+   "paramos",
+   "param"
+  ],
+  "past": [
+   "parei",
+   "parou",
+   "parou",
+   "paramos",
+   "pararam"
+  ]
+ },
+ {
+  "en": [
+   "store",
+   "stores",
+   "storing",
+   "stored",
+   "stored"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "armazenar",
+   "armazenando",
+   "armazenado"
+  ],
+  "pres": [
+   "armazeno",
+   "armazena",
+   "armazena",
+   "armazenamos",
+   "armazenam"
+  ],
+  "past": [
+   "armazenei",
+   "armazenou",
+   "armazenou",
+   "armazenamos",
+   "armazenaram"
+  ]
+ },
+ {
+  "en": [
+   "suggest",
+   "suggests",
+   "suggesting",
+   "suggested",
+   "suggested"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "sugerir",
+   "sugerindo",
+   "sugerido"
+  ],
+  "pres": [
+   "sugiro",
+   "sugere",
+   "sugere",
+   "sugerimos",
+   "sugerem"
+  ],
+  "past": [
+   "sugeri",
+   "sugeriu",
+   "sugeriu",
+   "sugerimos",
+   "sugeriram"
+  ]
+ },
+ {
+  "en": [
+   "summarize",
+   "summarizes",
+   "summarizing",
+   "summarized",
+   "summarized"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "resumir",
+   "resumindo",
+   "resumido"
+  ],
+  "pres": [
+   "resumo",
+   "resume",
+   "resume",
+   "resumimos",
+   "resumem"
+  ],
+  "past": [
+   "resumi",
+   "resumiu",
+   "resumiu",
+   "resumimos",
+   "resumiram"
+  ]
+ },
+ {
+  "en": [
+   "support",
+   "supports",
+   "supporting",
+   "supported",
+   "supported"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "apoiar",
+   "apoiando",
+   "apoiado"
+  ],
+  "pres": [
+   "apoio",
+   "apoia",
+   "apoia",
+   "apoiamos",
+   "apoiam"
+  ],
+  "past": [
+   "apoiei",
+   "apoiou",
+   "apoiou",
+   "apoiamos",
+   "apoiaram"
+  ]
+ },
+ {
+  "en": [
+   "take",
+   "takes",
+   "taking",
+   "took",
+   "taken"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "pegar",
+   "pegando",
+   "pegado"
+  ],
+  "pres": [
+   "pego",
+   "pega",
+   "pega",
+   "pegamos",
+   "pegam"
+  ],
+  "past": [
+   "peguei",
+   "pegou",
+   "pegou",
+   "pegamos",
+   "pegaram"
+  ]
+ },
+ {
+  "en": [
+   "talk",
+   "talks",
+   "talking",
+   "talked",
+   "talked"
+  ],
+  "irr": 0,
+  "g": "fala",
+  "pt": [
+   "conversar",
+   "conversando",
+   "conversado"
+  ],
+  "pres": [
+   "converso",
+   "conversa",
+   "conversa",
+   "conversamos",
+   "conversam"
+  ],
+  "past": [
+   "conversei",
+   "conversou",
+   "conversou",
+   "conversamos",
+   "conversaram"
+  ]
+ },
+ {
+  "en": [
+   "teach",
+   "teaches",
+   "teaching",
+   "taught",
+   "taught"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "ensinar",
+   "ensinando",
+   "ensinado"
+  ],
+  "pres": [
+   "ensino",
+   "ensina",
+   "ensina",
+   "ensinamos",
+   "ensinam"
+  ],
+  "past": [
+   "ensinei",
+   "ensinou",
+   "ensinou",
+   "ensinamos",
+   "ensinaram"
+  ]
+ },
+ {
+  "en": [
+   "tell",
+   "tells",
+   "telling",
+   "told",
+   "told"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "contar",
+   "contando",
+   "contado"
+  ],
+  "pres": [
+   "conto",
+   "conta",
+   "conta",
+   "contamos",
+   "contam"
+  ],
+  "past": [
+   "contei",
+   "contou",
+   "contou",
+   "contamos",
+   "contaram"
+  ]
+ },
+ {
+  "en": [
+   "test",
+   "tests",
+   "testing",
+   "tested",
+   "tested"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "testar",
+   "testando",
+   "testado"
+  ],
+  "pres": [
+   "testo",
+   "testa",
+   "testa",
+   "testamos",
+   "testam"
+  ],
+  "past": [
+   "testei",
+   "testou",
+   "testou",
+   "testamos",
+   "testaram"
+  ]
+ },
+ {
+  "en": [
+   "think",
+   "thinks",
+   "thinking",
+   "thought",
+   "thought"
+  ],
+  "irr": 1,
+  "g": "base",
+  "pt": [
+   "pensar",
+   "pensando",
+   "pensado"
+  ],
+  "pres": [
+   "penso",
+   "pensa",
+   "pensa",
+   "pensamos",
+   "pensam"
+  ],
+  "past": [
+   "pensei",
+   "pensou",
+   "pensou",
+   "pensamos",
+   "pensaram"
+  ]
+ },
+ {
+  "en": [
+   "throw",
+   "throws",
+   "throwing",
+   "threw",
+   "thrown"
+  ],
+  "irr": 1,
+  "g": "ti",
+  "pt": [
+   "lançar",
+   "lançando",
+   "lançado"
+  ],
+  "pres": [
+   "lanço",
+   "lança",
+   "lança",
+   "lançamos",
+   "lançam"
+  ],
+  "past": [
+   "lancei",
+   "lançou",
+   "lançou",
+   "lançamos",
+   "lançaram"
+  ]
+ },
+ {
+  "en": [
+   "try",
+   "tries",
+   "trying",
+   "tried",
+   "tried"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "tentar",
+   "tentando",
+   "tentado"
+  ],
+  "pres": [
+   "tento",
+   "tenta",
+   "tenta",
+   "tentamos",
+   "tentam"
+  ],
+  "past": [
+   "tentei",
+   "tentou",
+   "tentou",
+   "tentamos",
+   "tentaram"
+  ]
+ },
+ {
+  "en": [
+   "turn",
+   "turns",
+   "turning",
+   "turned",
+   "turned"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "girar",
+   "girando",
+   "girado"
+  ],
+  "pres": [
+   "giro",
+   "gira",
+   "gira",
+   "giramos",
+   "giram"
+  ],
+  "past": [
+   "girei",
+   "girou",
+   "girou",
+   "giramos",
+   "giraram"
+  ]
+ },
+ {
+  "en": [
+   "understand",
+   "understands",
+   "understanding",
+   "understood",
+   "understood"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "entender",
+   "entendendo",
+   "entendido"
+  ],
+  "pres": [
+   "entendo",
+   "entende",
+   "entende",
+   "entendemos",
+   "entendem"
+  ],
+  "past": [
+   "entendi",
+   "entendeu",
+   "entendeu",
+   "entendemos",
+   "entenderam"
+  ]
+ },
+ {
+  "en": [
+   "update",
+   "updates",
+   "updating",
+   "updated",
+   "updated"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "atualizar",
+   "atualizando",
+   "atualizado"
+  ],
+  "pres": [
+   "atualizo",
+   "atualiza",
+   "atualiza",
+   "atualizamos",
+   "atualizam"
+  ],
+  "past": [
+   "atualizei",
+   "atualizou",
+   "atualizou",
+   "atualizamos",
+   "atualizaram"
+  ]
+ },
+ {
+  "en": [
+   "upload",
+   "uploads",
+   "uploading",
+   "uploaded",
+   "uploaded"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "subir",
+   "subindo",
+   "subido"
+  ],
+  "pres": [
+   "subo",
+   "sobe",
+   "sobe",
+   "subimos",
+   "sobem"
+  ],
+  "past": [
+   "subi",
+   "subiu",
+   "subiu",
+   "subimos",
+   "subiram"
+  ]
+ },
+ {
+  "en": [
+   "use",
+   "uses",
+   "using",
+   "used",
+   "used"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "usar",
+   "usando",
+   "usado"
+  ],
+  "pres": [
+   "uso",
+   "usa",
+   "usa",
+   "usamos",
+   "usam"
+  ],
+  "past": [
+   "usei",
+   "usou",
+   "usou",
+   "usamos",
+   "usaram"
+  ]
+ },
+ {
+  "en": [
+   "validate",
+   "validates",
+   "validating",
+   "validated",
+   "validated"
+  ],
+  "irr": 0,
+  "g": "ti",
+  "pt": [
+   "validar",
+   "validando",
+   "validado"
+  ],
+  "pres": [
+   "valido",
+   "valida",
+   "valida",
+   "validamos",
+   "validam"
+  ],
+  "past": [
+   "validei",
+   "validou",
+   "validou",
+   "validamos",
+   "validaram"
+  ]
+ },
+ {
+  "en": [
+   "verify",
+   "verifies",
+   "verifying",
+   "verified",
+   "verified"
+  ],
+  "irr": 0,
+  "g": "acad",
+  "pt": [
+   "verificar",
+   "verificando",
+   "verificado"
+  ],
+  "pres": [
+   "verifico",
+   "verifica",
+   "verifica",
+   "verificamos",
+   "verificam"
+  ],
+  "past": [
+   "verifiquei",
+   "verificou",
+   "verificou",
+   "verificamos",
+   "verificaram"
+  ]
+ },
+ {
+  "en": [
+   "wait",
+   "waits",
+   "waiting",
+   "waited",
+   "waited"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "aguardar",
+   "aguardando",
+   "aguardado"
+  ],
+  "pres": [
+   "aguardo",
+   "aguarda",
+   "aguarda",
+   "aguardamos",
+   "aguardam"
+  ],
+  "past": [
+   "aguardei",
+   "aguardou",
+   "aguardou",
+   "aguardamos",
+   "aguardaram"
+  ]
+ },
+ {
+  "en": [
+   "walk",
+   "walks",
+   "walking",
+   "walked",
+   "walked"
+  ],
+  "irr": 0,
+  "g": "mov",
+  "pt": [
+   "caminhar",
+   "caminhando",
+   "caminhado"
+  ],
+  "pres": [
+   "caminho",
+   "caminha",
+   "caminha",
+   "caminhamos",
+   "caminham"
+  ],
+  "past": [
+   "caminhei",
+   "caminhou",
+   "caminhou",
+   "caminhamos",
+   "caminharam"
+  ]
+ },
+ {
+  "en": [
+   "want",
+   "wants",
+   "wanting",
+   "wanted",
+   "wanted"
+  ],
+  "irr": 0,
+  "g": "base",
+  "pt": [
+   "querer",
+   "querendo",
+   "querido"
+  ],
+  "pres": [
+   "quero",
+   "quer",
+   "quer",
+   "queremos",
+   "querem"
+  ],
+  "past": [
+   "quis",
+   "quis",
+   "quis",
+   "quisemos",
+   "quiseram"
+  ]
+ },
+ {
+  "en": [
+   "watch",
+   "watches",
+   "watching",
+   "watched",
+   "watched"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "assistir",
+   "assistindo",
+   "assistido"
+  ],
+  "pres": [
+   "assisto",
+   "assiste",
+   "assiste",
+   "assistimos",
+   "assistem"
+  ],
+  "past": [
+   "assisti",
+   "assistiu",
+   "assistiu",
+   "assistimos",
+   "assistiram"
+  ]
+ },
+ {
+  "en": [
+   "wear",
+   "wears",
+   "wearing",
+   "wore",
+   "worn"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "vestir",
+   "vestindo",
+   "vestido"
+  ],
+  "pres": [
+   "visto",
+   "veste",
+   "veste",
+   "vestimos",
+   "vestem"
+  ],
+  "past": [
+   "vesti",
+   "vestiu",
+   "vestiu",
+   "vestimos",
+   "vestiram"
+  ]
+ },
+ {
+  "en": [
+   "win",
+   "wins",
+   "winning",
+   "won",
+   "won"
+  ],
+  "irr": 1,
+  "g": "dia",
+  "pt": [
+   "vencer",
+   "vencendo",
+   "vencido"
+  ],
+  "pres": [
+   "venço",
+   "vence",
+   "vence",
+   "vencemos",
+   "vencem"
+  ],
+  "past": [
+   "venci",
+   "venceu",
+   "venceu",
+   "vencemos",
+   "venceram"
+  ]
+ },
+ {
+  "en": [
+   "work",
+   "works",
+   "working",
+   "worked",
+   "worked"
+  ],
+  "irr": 0,
+  "g": "dia",
+  "pt": [
+   "trabalhar",
+   "trabalhando",
+   "trabalhado"
+  ],
+  "pres": [
+   "trabalho",
+   "trabalha",
+   "trabalha",
+   "trabalhamos",
+   "trabalham"
+  ],
+  "past": [
+   "trabalhei",
+   "trabalhou",
+   "trabalhou",
+   "trabalhamos",
+   "trabalharam"
+  ]
+ },
+ {
+  "en": [
+   "write",
+   "writes",
+   "writing",
+   "wrote",
+   "written"
+  ],
+  "irr": 1,
+  "g": "fala",
+  "pt": [
+   "escrever",
+   "escrevendo",
+   "escrito"
+  ],
+  "pres": [
+   "escrevo",
+   "escreve",
+   "escreve",
+   "escrevemos",
+   "escrevem"
+  ],
+  "past": [
+   "escrevi",
+   "escreveu",
+   "escreveu",
+   "escrevemos",
+   "escreveram"
+  ]
+ }
+  ]
