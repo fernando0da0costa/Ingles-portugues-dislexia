@@ -50,6 +50,16 @@ E abra `http://localhost:8000`.
 
 ## GitHub Pages
 
+A ordem importa. **Habilite o Pages antes do primeiro push** — se o
+workflow subir antes, o environment `github-pages` ainda não existe e a
+primeira execução falha sem dizer o porquê.
+
+1. Crie o repositório vazio no GitHub
+2. **Settings → Pages → Source: `GitHub Actions`**
+   (não `Deploy from a branch` — os dois caminhos são excludentes,
+   e com o branch selecionado o workflow roda e não publica nada)
+3. Só então:
+
 ```bash
 git init
 git add .
@@ -59,11 +69,27 @@ git remote add origin git@github.com:USUARIO/maquina-de-verbos.git
 git push -u origin main
 ```
 
-Depois, em **Settings → Pages**: source `Deploy from a branch`,
-branch `main`, pasta `/ (root)`. Sai no ar em
-`https://USUARIO.github.io/maquina-de-verbos/`.
+Sai no ar em `https://USUARIO.github.io/maquina-de-verbos/`.
 
-Não precisa de build, bundler nem dependência. É HTML, CSS e um JS.
+O deploy está em `.github/workflows/deploy.yml`. Ele roda a cada push na
+`main` e também pelo botão da aba Actions.
+
+### O passo de validação
+
+Antes de publicar, o workflow roda:
+
+```bash
+node scripts/check-verbs.js
+```
+
+Se o `verbs.json` estiver quebrado, o deploy para e o site no ar continua
+o antigo. O script barra: campo faltando, número errado de pessoas, grupo
+inexistente, verbo repetido e lista fora de ordem alfabética. E avisa (sem
+barrar) sobre `irr` provavelmente errado e tradução duplicada.
+
+Rode na mão antes de commitar. Não precisa instalar nada — só Node.
+
+Fora esse script, não há build, bundler nem dependência.
 
 ## O que precisa de internet
 
@@ -83,4 +109,3 @@ ou em `localhost`, e não em arquivo aberto do disco.
 Fica em `localStorage`, chave `maquina-de-verbos:v1`. Nunca sai do navegador.
 Um verbo entra em **Atenção** sozinho depois de 2 erros no treino, e dá para
 marcar e desmarcar na mão. A aba Histórico apaga tudo ou só as marcas.
-

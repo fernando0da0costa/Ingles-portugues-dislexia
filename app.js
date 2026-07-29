@@ -1033,4 +1033,3 @@ fetch("verbs.json")
       'Rode um servidor na pasta — <code>python3 -m http.server</code> — e abra <code>localhost:8000</code>. '+
       'No GitHub Pages funciona sem nenhum ajuste.</p>';
   });
-

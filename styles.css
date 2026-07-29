@@ -312,4 +312,3 @@ tr.flagged td{box-shadow:inset 3px 0 0 var(--verb)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
 .score{font-size:34px;font-weight:700;line-height:1;margin-bottom:4px}
 .score.good{color:var(--ok)} .score.mid{color:var(--verb)} .score.bad{color:var(--verb)}
-
